@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T07:58:50.807616+00:00",
+  "checked_at_utc": "2026-11-28T20:15:19.138824+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1261,7 +1261,7 @@
       "company": "Monzo",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 56,
+      "listings": 55,
       "matches": 0,
       "detail": ""
     },

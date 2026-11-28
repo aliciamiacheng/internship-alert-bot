@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-11-28T07:58:50.807616+00:00
+Checked: 2026-11-28T20:15:19.138824+00:00
 
 empty: 1 | ok: 58 | unconfigured: 129
 
@@ -165,7 +165,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Duolingo | greenhouse | ok | 54 | 0 |  |
 | Atlassian | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Wise | greenhouse | ok | 18 | 0 |  |
-| Monzo | greenhouse | ok | 56 | 0 |  |
+| Monzo | greenhouse | ok | 55 | 0 |  |
 | Linear | ashby | ok | 30 | 0 |  |
 | Ashby | ashby | ok | 79 | 0 |  |
 | Webflow | greenhouse | empty | 0 | 0 |  |
