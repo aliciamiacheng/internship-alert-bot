@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T20:15:19.138824+00:00",
+  "checked_at_utc": "2026-11-29T07:38:50.325610+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1029,7 +1029,7 @@
       "company": "Coinbase",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 256,
+      "listings": 257,
       "matches": 3,
       "detail": ""
     },
@@ -1165,7 +1165,7 @@
       "company": "Brex",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 266,
+      "listings": 262,
       "matches": 0,
       "detail": ""
     },
@@ -1477,7 +1477,7 @@
       "company": "Zocdoc",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 63,
+      "listings": 62,
       "matches": 0,
       "detail": ""
     },
