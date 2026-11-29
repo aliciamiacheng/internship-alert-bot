@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T07:38:50.325610+00:00",
+  "checked_at_utc": "2026-11-29T20:39:26.252407+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1013,7 +1013,7 @@
       "company": "Block",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 183,
+      "listings": 184,
       "matches": 0,
       "detail": ""
     },
@@ -1085,7 +1085,7 @@
       "company": "OpenAI",
       "source": "ashby",
       "status": "ok",
-      "listings": 876,
+      "listings": 877,
       "matches": 0,
       "detail": ""
     },
@@ -1109,7 +1109,7 @@
       "company": "Cohere",
       "source": "ashby",
       "status": "ok",
-      "listings": 121,
+      "listings": 122,
       "matches": 0,
       "detail": ""
     },
@@ -1477,7 +1477,7 @@
       "company": "Zocdoc",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 62,
+      "listings": 60,
       "matches": 0,
       "detail": ""
     },

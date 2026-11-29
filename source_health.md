@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-11-29T07:38:50.325610+00:00
+Checked: 2026-11-29T20:39:26.252407+00:00
 
 empty: 1 | ok: 58 | unconfigured: 129
 
@@ -134,7 +134,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 200 | 0 |  |
 | Stripe | greenhouse | ok | 771 | 2 |  |
-| Block | greenhouse | ok | 183 | 0 |  |
+| Block | greenhouse | ok | 184 | 0 |  |
 | Robinhood | greenhouse | ok | 162 | 0 |  |
 | Coinbase | greenhouse | ok | 257 | 3 |  |
 | Datadog | greenhouse | ok | 392 | 0 |  |
@@ -143,10 +143,10 @@ OK means the configured board returned postings; an employer may also post on an
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anthropic | greenhouse | ok | 634 | 0 |  |
-| OpenAI | ashby | ok | 876 | 0 |  |
+| OpenAI | ashby | ok | 877 | 0 |  |
 | Perplexity | ashby | ok | 150 | 2 |  |
 | Scale AI | greenhouse | ok | 158 | 1 |  |
-| Cohere | ashby | ok | 121 | 0 |  |
+| Cohere | ashby | ok | 122 | 0 |  |
 | Mistral AI | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Hugging Face | none | unconfigured | 0 | 0 | No approved listing source configured |
 | xAI | greenhouse | ok | 300 | 2 |  |
@@ -192,7 +192,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Tripadvisor | greenhouse | ok | 16 | 0 |  |
 | Grab | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NerdWallet | ashby | ok | 27 | 0 |  |
-| Zocdoc | greenhouse | ok | 62 | 0 |  |
+| Zocdoc | greenhouse | ok | 60 | 0 |  |
 | Vanta | ashby | ok | 61 | 0 |  |
 | Carta | greenhouse | ok | 82 | 0 |  |
 | Klarna | none | unconfigured | 0 | 0 | No approved listing source configured |
