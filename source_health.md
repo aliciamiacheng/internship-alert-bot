@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-01T02:28:40.542549+00:00
+Checked: 2026-12-01T04:13:32.039009+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -132,7 +132,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Meta | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Airbnb | greenhouse | ok | 194 | 0 |  |
+| Airbnb | greenhouse | ok | 192 | 0 |  |
 | Stripe | greenhouse | ok | 769 | 2 |  |
 | Block | greenhouse | ok | 183 | 0 |  |
 | Robinhood | greenhouse | ok | 163 | 0 |  |
