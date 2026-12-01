@@ -1,8 +1,8 @@
 # Internship source verification
 
-Checked: 2026-11-30T08:38:04.905230+00:00
+Checked: 2026-12-01T02:28:40.542549+00:00
 
-empty: 1 | ok: 58 | unconfigured: 129
+empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
 OK means the configured board returned postings; an employer may also post on another portal. Unconfigured and error sources need attention.
 
@@ -74,31 +74,31 @@ OK means the configured board returned postings; an employer may also post on an
 | Citadel | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Citadel Securities | none | unconfigured | 0 | 0 | No approved listing source configured |
 | D. E. Shaw | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Point72 | greenhouse | ok | 200 | 5 |  |
+| Point72 | greenhouse | ok | 202 | 5 |  |
 | Two Sigma | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Bridgewater | none | unconfigured | 0 | 0 | No approved listing source configured |
 | AQR Capital Management | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Balyasny Asset Management | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Millennium | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Man Group | greenhouse | ok | 65 | 2 |  |
+| Man Group | greenhouse | ok | 62 | 1 |  |
 | Marshall Wace | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Brevan Howard | none | unconfigured | 0 | 0 | No approved listing source configured |
 | ExodusPoint | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Soros Fund Management | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Schonfeld | greenhouse | ok | 66 | 1 |  |
+| Schonfeld | greenhouse | ok | 67 | 1 |  |
 | Squarepoint | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Qube Research & Technologies | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Optiver | none | unconfigured | 0 | 0 | No approved listing source configured |
-| IMC | greenhouse | ok | 151 | 5 |  |
+| IMC | greenhouse | ok | 148 | 5 |  |
 | Hudson River Trading | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Jump Trading | greenhouse | ok | 83 | 4 |  |
+| Jump Trading | greenhouse | ok | 82 | 4 |  |
 | DRW | none | unconfigured | 0 | 0 | No approved listing source configured |
 | SIG | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Virtu Financial | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Akuna Capital | greenhouse | ok | 31 | 1 |  |
 | Five Rings | greenhouse | ok | 22 | 1 |  |
 | Belvedere Trading | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Flow Traders | greenhouse | ok | 45 | 2 |  |
+| Flow Traders | greenhouse | ok | 44 | 2 |  |
 | BP Trading & Shipping | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Blackstone | none | unconfigured | 0 | 0 | No approved listing source configured |
 | KKR | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -132,67 +132,67 @@ OK means the configured board returned postings; an employer may also post on an
 | Meta | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Airbnb | greenhouse | ok | 199 | 0 |  |
-| Stripe | greenhouse | ok | 770 | 2 |  |
+| Airbnb | greenhouse | ok | 194 | 0 |  |
+| Stripe | greenhouse | ok | 769 | 2 |  |
 | Block | greenhouse | ok | 183 | 0 |  |
-| Robinhood | greenhouse | ok | 162 | 0 |  |
-| Coinbase | greenhouse | ok | 257 | 3 |  |
+| Robinhood | greenhouse | ok | 163 | 0 |  |
+| Coinbase | greenhouse | ok | 253 | 3 |  |
 | Datadog | greenhouse | ok | 391 | 0 |  |
-| Snowflake | ashby | ok | 380 | 1 |  |
-| Databricks | greenhouse | ok | 892 | 2 |  |
+| Snowflake | ashby | ok | 381 | 1 |  |
+| Databricks | greenhouse | ok | 881 | 2 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 634 | 0 |  |
-| OpenAI | ashby | ok | 875 | 0 |  |
-| Perplexity | ashby | ok | 150 | 2 |  |
-| Scale AI | greenhouse | ok | 158 | 1 |  |
-| Cohere | ashby | ok | 122 | 0 |  |
+| Anthropic | greenhouse | ok | 630 | 0 |  |
+| OpenAI | ashby | ok | 865 | 0 |  |
+| Perplexity | ashby | ok | 148 | 2 |  |
+| Scale AI | greenhouse | ok | 157 | 1 |  |
+| Cohere | ashby | ok | 118 | 0 |  |
 | Mistral AI | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Hugging Face | none | unconfigured | 0 | 0 | No approved listing source configured |
-| xAI | greenhouse | ok | 300 | 2 |  |
+| xAI | greenhouse | error | 0 | 0 | HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
 | Applied Intuition | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anduril | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Ramp | ashby | ok | 183 | 1 |  |
-| Brex | greenhouse | ok | 262 | 0 |  |
+| Ramp | ashby | ok | 181 | 1 |  |
+| Brex | greenhouse | ok | 271 | 0 |  |
 | Rippling | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Figma | greenhouse | ok | 138 | 0 |  |
-| Notion | ashby | ok | 173 | 0 |  |
+| Figma | greenhouse | ok | 134 | 0 |  |
+| Notion | ashby | ok | 177 | 0 |  |
 | Canva | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Plaid | ashby | ok | 144 | 0 |  |
-| Mercury | greenhouse | ok | 67 | 0 |  |
+| Plaid | ashby | ok | 143 | 0 |  |
+| Mercury | greenhouse | ok | 66 | 0 |  |
 | Deel | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Vercel | greenhouse | ok | 85 | 0 |  |
+| Vercel | greenhouse | ok | 86 | 0 |  |
 | Duolingo | greenhouse | ok | 54 | 0 |  |
 | Atlassian | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Wise | greenhouse | ok | 18 | 0 |  |
-| Monzo | greenhouse | ok | 55 | 0 |  |
+| Wise | greenhouse | ok | 19 | 0 |  |
+| Monzo | greenhouse | ok | 59 | 0 |  |
 | Linear | ashby | ok | 30 | 0 |  |
 | Ashby | ashby | ok | 77 | 0 |  |
 | Webflow | greenhouse | empty | 0 | 0 |  |
 | Airtable | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Miro | ashby | ok | 13 | 0 |  |
-| Amplitude | ashby | ok | 47 | 0 |  |
-| Mixpanel | greenhouse | ok | 41 | 0 |  |
-| Intercom | greenhouse | ok | 135 | 0 |  |
+| Miro | ashby | ok | 14 | 0 |  |
+| Amplitude | ashby | ok | 45 | 0 |  |
+| Mixpanel | greenhouse | ok | 39 | 0 |  |
+| Intercom | greenhouse | ok | 132 | 0 |  |
 | PostHog | ashby | ok | 9 | 0 |  |
 | Lattice | greenhouse | ok | 2 | 0 |  |
-| Asana | greenhouse | ok | 107 | 0 |  |
+| Asana | greenhouse | ok | 104 | 0 |  |
 | Monday.com | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Check | ashby | ok | 7 | 0 |  |
-| Taktile | ashby | ok | 39 | 0 |  |
-| Omnea | ashby | ok | 67 | 0 |  |
+| Check | ashby | ok | 13 | 0 |  |
+| Taktile | ashby | ok | 40 | 0 |  |
+| Omnea | ashby | ok | 66 | 0 |  |
 | Gradient Labs | ashby | ok | 1 | 0 |  |
-| Gusto | greenhouse | ok | 86 | 0 |  |
-| Chime | greenhouse | ok | 76 | 0 |  |
-| N26 | greenhouse | ok | 27 | 0 |  |
+| Gusto | greenhouse | ok | 83 | 0 |  |
+| Chime | greenhouse | ok | 78 | 0 |  |
+| N26 | greenhouse | ok | 25 | 0 |  |
 | Revolut | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Pleo | ashby | ok | 29 | 0 |  |
+| Pleo | ashby | ok | 26 | 0 |  |
 | Turo | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Klook | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Tripadvisor | greenhouse | ok | 16 | 0 |  |
+| Tripadvisor | greenhouse | ok | 17 | 0 |  |
 | Grab | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NerdWallet | ashby | ok | 27 | 0 |  |
-| Zocdoc | greenhouse | ok | 59 | 0 |  |
-| Vanta | ashby | ok | 61 | 0 |  |
+| Zocdoc | greenhouse | ok | 58 | 0 |  |
+| Vanta | ashby | ok | 60 | 0 |  |
 | Carta | greenhouse | ok | 82 | 0 |  |
 | Klarna | none | unconfigured | 0 | 0 | No approved listing source configured |
