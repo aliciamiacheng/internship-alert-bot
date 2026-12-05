@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-04T20:57:40.429776+00:00
+Checked: 2026-12-05T07:58:39.072481+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -91,7 +91,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Optiver | none | unconfigured | 0 | 0 | No approved listing source configured |
 | IMC | greenhouse | ok | 142 | 2 |  |
 | Hudson River Trading | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Jump Trading | greenhouse | ok | 81 | 4 |  |
+| Jump Trading | greenhouse | ok | 80 | 4 |  |
 | DRW | none | unconfigured | 0 | 0 | No approved listing source configured |
 | SIG | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Virtu Financial | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -132,57 +132,57 @@ OK means the configured board returned postings; an employer may also post on an
 | Meta | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Airbnb | greenhouse | ok | 190 | 0 |  |
+| Airbnb | greenhouse | ok | 191 | 0 |  |
 | Stripe | greenhouse | ok | 750 | 2 |  |
-| Block | greenhouse | ok | 181 | 0 |  |
-| Robinhood | greenhouse | ok | 179 | 2 |  |
-| Coinbase | greenhouse | ok | 260 | 2 |  |
+| Block | greenhouse | ok | 178 | 0 |  |
+| Robinhood | greenhouse | ok | 182 | 2 |  |
+| Coinbase | greenhouse | ok | 259 | 2 |  |
 | Datadog | greenhouse | ok | 392 | 0 |  |
-| Snowflake | ashby | ok | 401 | 1 |  |
-| Databricks | greenhouse | ok | 848 | 2 |  |
+| Snowflake | ashby | ok | 398 | 1 |  |
+| Databricks | greenhouse | ok | 847 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 656 | 0 |  |
-| OpenAI | ashby | ok | 882 | 0 |  |
+| Anthropic | greenhouse | ok | 668 | 0 |  |
+| OpenAI | ashby | ok | 884 | 0 |  |
 | Perplexity | ashby | ok | 143 | 2 |  |
-| Scale AI | greenhouse | ok | 161 | 1 |  |
-| Cohere | ashby | ok | 114 | 0 |  |
+| Scale AI | greenhouse | ok | 160 | 1 |  |
+| Cohere | ashby | ok | 113 | 0 |  |
 | Mistral AI | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Hugging Face | none | unconfigured | 0 | 0 | No approved listing source configured |
 | xAI | greenhouse | error | 0 | 0 | HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
 | Applied Intuition | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anduril | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Ramp | ashby | ok | 178 | 1 |  |
+| Ramp | ashby | ok | 185 | 1 |  |
 | Brex | greenhouse | ok | 262 | 0 |  |
 | Rippling | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Figma | greenhouse | ok | 136 | 0 |  |
-| Notion | ashby | ok | 176 | 0 |  |
+| Figma | greenhouse | ok | 132 | 0 |  |
+| Notion | ashby | ok | 177 | 0 |  |
 | Canva | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Plaid | ashby | ok | 141 | 0 |  |
+| Plaid | ashby | ok | 140 | 0 |  |
 | Mercury | greenhouse | ok | 67 | 0 |  |
 | Deel | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Vercel | greenhouse | ok | 82 | 0 |  |
+| Vercel | greenhouse | ok | 81 | 0 |  |
 | Duolingo | greenhouse | ok | 58 | 0 |  |
 | Atlassian | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Wise | greenhouse | ok | 19 | 0 |  |
 | Monzo | greenhouse | ok | 66 | 0 |  |
-| Linear | ashby | ok | 31 | 0 |  |
+| Linear | ashby | ok | 30 | 0 |  |
 | Ashby | ashby | ok | 72 | 0 |  |
 | Webflow | greenhouse | empty | 0 | 0 |  |
 | Airtable | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Miro | ashby | ok | 13 | 0 |  |
-| Amplitude | ashby | ok | 51 | 0 |  |
-| Mixpanel | greenhouse | ok | 39 | 0 |  |
+| Amplitude | ashby | ok | 52 | 0 |  |
+| Mixpanel | greenhouse | ok | 36 | 0 |  |
 | Intercom | greenhouse | ok | 127 | 0 |  |
 | PostHog | ashby | ok | 10 | 0 |  |
-| Lattice | greenhouse | ok | 5 | 0 |  |
-| Asana | greenhouse | ok | 110 | 0 |  |
+| Lattice | greenhouse | ok | 6 | 0 |  |
+| Asana | greenhouse | ok | 111 | 0 |  |
 | Monday.com | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Check | ashby | ok | 13 | 0 |  |
 | Taktile | ashby | ok | 45 | 0 |  |
 | Omnea | ashby | ok | 70 | 0 |  |
 | Gradient Labs | ashby | ok | 1 | 0 |  |
-| Gusto | greenhouse | ok | 83 | 0 |  |
+| Gusto | greenhouse | ok | 84 | 0 |  |
 | Chime | greenhouse | ok | 77 | 0 |  |
 | N26 | greenhouse | ok | 27 | 0 |  |
 | Revolut | none | unconfigured | 0 | 0 | No approved listing source configured |
