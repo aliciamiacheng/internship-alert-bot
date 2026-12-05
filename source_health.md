@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-05T07:58:39.072481+00:00
+Checked: 2026-12-05T20:39:12.502848+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -135,14 +135,14 @@ OK means the configured board returned postings; an employer may also post on an
 | Airbnb | greenhouse | ok | 191 | 0 |  |
 | Stripe | greenhouse | ok | 750 | 2 |  |
 | Block | greenhouse | ok | 178 | 0 |  |
-| Robinhood | greenhouse | ok | 182 | 2 |  |
+| Robinhood | greenhouse | ok | 181 | 2 |  |
 | Coinbase | greenhouse | ok | 259 | 2 |  |
 | Datadog | greenhouse | ok | 392 | 0 |  |
 | Snowflake | ashby | ok | 398 | 1 |  |
 | Databricks | greenhouse | ok | 847 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 668 | 0 |  |
+| Anthropic | greenhouse | ok | 667 | 0 |  |
 | OpenAI | ashby | ok | 884 | 0 |  |
 | Perplexity | ashby | ok | 143 | 2 |  |
 | Scale AI | greenhouse | ok | 160 | 1 |  |
@@ -153,7 +153,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Applied Intuition | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anduril | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Ramp | ashby | ok | 185 | 1 |  |
-| Brex | greenhouse | ok | 262 | 0 |  |
+| Brex | greenhouse | ok | 260 | 0 |  |
 | Rippling | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Figma | greenhouse | ok | 132 | 0 |  |
 | Notion | ashby | ok | 177 | 0 |  |
