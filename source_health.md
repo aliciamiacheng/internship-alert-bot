@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-06T07:45:03.941653+00:00
+Checked: 2026-12-06T20:40:10.973365+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -139,10 +139,10 @@ OK means the configured board returned postings; an employer may also post on an
 | Coinbase | greenhouse | ok | 259 | 2 |  |
 | Datadog | greenhouse | ok | 392 | 0 |  |
 | Snowflake | ashby | ok | 399 | 1 |  |
-| Databricks | greenhouse | ok | 846 | 1 |  |
+| Databricks | greenhouse | ok | 845 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 667 | 0 |  |
+| Anthropic | greenhouse | ok | 666 | 0 |  |
 | OpenAI | ashby | ok | 884 | 0 |  |
 | Perplexity | ashby | ok | 143 | 2 |  |
 | Scale AI | greenhouse | ok | 160 | 1 |  |
@@ -175,7 +175,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Mixpanel | greenhouse | ok | 35 | 0 |  |
 | Intercom | greenhouse | ok | 130 | 0 |  |
 | PostHog | ashby | ok | 10 | 0 |  |
-| Lattice | greenhouse | ok | 6 | 0 |  |
+| Lattice | greenhouse | ok | 4 | 0 |  |
 | Asana | greenhouse | ok | 111 | 0 |  |
 | Monday.com | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Check | ashby | ok | 13 | 0 |  |
@@ -184,7 +184,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Gradient Labs | ashby | ok | 1 | 0 |  |
 | Gusto | greenhouse | ok | 84 | 0 |  |
 | Chime | greenhouse | ok | 77 | 0 |  |
-| N26 | greenhouse | ok | 27 | 0 |  |
+| N26 | greenhouse | ok | 25 | 0 |  |
 | Revolut | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Pleo | ashby | ok | 19 | 0 |  |
 | Turo | none | unconfigured | 0 | 0 | No approved listing source configured |
