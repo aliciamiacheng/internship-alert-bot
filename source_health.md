@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-05T20:39:12.502848+00:00
+Checked: 2026-12-06T07:45:03.941653+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -135,11 +135,11 @@ OK means the configured board returned postings; an employer may also post on an
 | Airbnb | greenhouse | ok | 191 | 0 |  |
 | Stripe | greenhouse | ok | 750 | 2 |  |
 | Block | greenhouse | ok | 178 | 0 |  |
-| Robinhood | greenhouse | ok | 181 | 2 |  |
+| Robinhood | greenhouse | ok | 179 | 2 |  |
 | Coinbase | greenhouse | ok | 259 | 2 |  |
 | Datadog | greenhouse | ok | 392 | 0 |  |
-| Snowflake | ashby | ok | 398 | 1 |  |
-| Databricks | greenhouse | ok | 847 | 1 |  |
+| Snowflake | ashby | ok | 399 | 1 |  |
+| Databricks | greenhouse | ok | 846 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anthropic | greenhouse | ok | 667 | 0 |  |
@@ -172,8 +172,8 @@ OK means the configured board returned postings; an employer may also post on an
 | Airtable | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Miro | ashby | ok | 13 | 0 |  |
 | Amplitude | ashby | ok | 52 | 0 |  |
-| Mixpanel | greenhouse | ok | 36 | 0 |  |
-| Intercom | greenhouse | ok | 127 | 0 |  |
+| Mixpanel | greenhouse | ok | 35 | 0 |  |
+| Intercom | greenhouse | ok | 130 | 0 |  |
 | PostHog | ashby | ok | 10 | 0 |  |
 | Lattice | greenhouse | ok | 6 | 0 |  |
 | Asana | greenhouse | ok | 111 | 0 |  |
