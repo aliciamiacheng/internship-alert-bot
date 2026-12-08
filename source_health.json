@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T02:14:12.096789+00:00",
+  "checked_at_utc": "2026-12-08T03:11:02.701173+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1005,7 +1005,7 @@
       "company": "Stripe",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 741,
+      "listings": 742,
       "matches": 2,
       "detail": ""
     },
@@ -1077,7 +1077,7 @@
       "company": "Anthropic",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 682,
+      "listings": 681,
       "matches": 0,
       "detail": ""
     },
@@ -1085,7 +1085,7 @@
       "company": "OpenAI",
       "source": "ashby",
       "status": "ok",
-      "listings": 886,
+      "listings": 885,
       "matches": 0,
       "detail": ""
     },

@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-08T02:14:12.096789+00:00
+Checked: 2026-12-08T03:11:02.701173+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -133,7 +133,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 192 | 0 |  |
-| Stripe | greenhouse | ok | 741 | 2 |  |
+| Stripe | greenhouse | ok | 742 | 2 |  |
 | Block | greenhouse | ok | 177 | 0 |  |
 | Robinhood | greenhouse | ok | 178 | 2 |  |
 | Coinbase | greenhouse | ok | 253 | 2 |  |
@@ -142,8 +142,8 @@ OK means the configured board returned postings; an employer may also post on an
 | Databricks | greenhouse | ok | 838 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 682 | 0 |  |
-| OpenAI | ashby | ok | 886 | 0 |  |
+| Anthropic | greenhouse | ok | 681 | 0 |  |
+| OpenAI | ashby | ok | 885 | 0 |  |
 | Perplexity | ashby | ok | 145 | 2 |  |
 | Scale AI | greenhouse | ok | 159 | 1 |  |
 | Cohere | ashby | ok | 111 | 0 |  |
