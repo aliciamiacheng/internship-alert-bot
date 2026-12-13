@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-12T09:43:25.385775+00:00
+Checked: 2026-12-13T04:36:56.592577+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -133,20 +133,20 @@ OK means the configured board returned postings; an employer may also post on an
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 179 | 0 |  |
-| Stripe | greenhouse | ok | 734 | 2 |  |
+| Stripe | greenhouse | ok | 732 | 2 |  |
 | Block | greenhouse | ok | 187 | 0 |  |
 | Robinhood | greenhouse | ok | 188 | 2 |  |
-| Coinbase | greenhouse | ok | 243 | 2 |  |
+| Coinbase | greenhouse | ok | 245 | 2 |  |
 | Datadog | greenhouse | ok | 405 | 0 |  |
 | Snowflake | ashby | ok | 411 | 1 |  |
 | Databricks | greenhouse | ok | 802 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anthropic | greenhouse | ok | 718 | 0 |  |
-| OpenAI | ashby | ok | 905 | 0 |  |
+| OpenAI | ashby | ok | 904 | 0 |  |
 | Perplexity | ashby | ok | 146 | 2 |  |
 | Scale AI | greenhouse | ok | 162 | 1 |  |
-| Cohere | ashby | ok | 114 | 0 |  |
+| Cohere | ashby | ok | 117 | 0 |  |
 | Mistral AI | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Hugging Face | none | unconfigured | 0 | 0 | No approved listing source configured |
 | xAI | greenhouse | error | 0 | 0 | HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
@@ -165,7 +165,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Duolingo | greenhouse | ok | 62 | 0 |  |
 | Atlassian | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Wise | greenhouse | ok | 18 | 0 |  |
-| Monzo | greenhouse | ok | 66 | 0 |  |
+| Monzo | greenhouse | ok | 65 | 0 |  |
 | Linear | ashby | ok | 30 | 0 |  |
 | Ashby | ashby | ok | 65 | 0 |  |
 | Webflow | greenhouse | empty | 0 | 0 |  |
