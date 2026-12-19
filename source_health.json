@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T12:26:53.887628+00:00",
+  "checked_at_utc": "2026-12-19T21:27:00.821736+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1021,7 +1021,7 @@
       "company": "Robinhood",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 214,
+      "listings": 215,
       "matches": 2,
       "detail": ""
     },
@@ -1085,7 +1085,7 @@
       "company": "OpenAI",
       "source": "ashby",
       "status": "ok",
-      "listings": 908,
+      "listings": 906,
       "matches": 0,
       "detail": ""
     },
@@ -1213,7 +1213,7 @@
       "company": "Mercury",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 61,
+      "listings": 60,
       "matches": 0,
       "detail": ""
     },

@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-19T12:26:53.887628+00:00
+Checked: 2026-12-19T21:27:00.821736+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -135,7 +135,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Airbnb | greenhouse | ok | 189 | 0 |  |
 | Stripe | greenhouse | ok | 741 | 3 |  |
 | Block | greenhouse | ok | 178 | 0 |  |
-| Robinhood | greenhouse | ok | 214 | 2 |  |
+| Robinhood | greenhouse | ok | 215 | 2 |  |
 | Coinbase | greenhouse | ok | 221 | 2 |  |
 | Datadog | greenhouse | ok | 392 | 0 |  |
 | Snowflake | ashby | ok | 404 | 2 |  |
@@ -143,7 +143,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anthropic | greenhouse | ok | 726 | 0 |  |
-| OpenAI | ashby | ok | 908 | 0 |  |
+| OpenAI | ashby | ok | 906 | 0 |  |
 | Perplexity | ashby | ok | 152 | 2 |  |
 | Scale AI | greenhouse | ok | 152 | 1 |  |
 | Cohere | ashby | ok | 135 | 0 |  |
@@ -159,7 +159,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Notion | ashby | ok | 173 | 0 |  |
 | Canva | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Plaid | ashby | ok | 129 | 0 |  |
-| Mercury | greenhouse | ok | 61 | 0 |  |
+| Mercury | greenhouse | ok | 60 | 0 |  |
 | Deel | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Vercel | greenhouse | ok | 82 | 0 |  |
 | Duolingo | greenhouse | ok | 61 | 0 |  |
