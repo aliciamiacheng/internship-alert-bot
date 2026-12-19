@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T05:24:33.723495+00:00",
+  "checked_at_utc": "2026-12-19T12:26:53.887628+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1005,7 +1005,7 @@
       "company": "Stripe",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 742,
+      "listings": 741,
       "matches": 3,
       "detail": ""
     },
@@ -1077,7 +1077,7 @@
       "company": "Anthropic",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 727,
+      "listings": 726,
       "matches": 0,
       "detail": ""
     },
@@ -1157,7 +1157,7 @@
       "company": "Ramp",
       "source": "ashby",
       "status": "ok",
-      "listings": 179,
+      "listings": 183,
       "matches": 1,
       "detail": ""
     },
@@ -1397,7 +1397,7 @@
       "company": "Gusto",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 83,
+      "listings": 82,
       "matches": 0,
       "detail": ""
     },

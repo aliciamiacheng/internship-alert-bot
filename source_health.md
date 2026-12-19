@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-19T05:24:33.723495+00:00
+Checked: 2026-12-19T12:26:53.887628+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -133,7 +133,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 189 | 0 |  |
-| Stripe | greenhouse | ok | 742 | 3 |  |
+| Stripe | greenhouse | ok | 741 | 3 |  |
 | Block | greenhouse | ok | 178 | 0 |  |
 | Robinhood | greenhouse | ok | 214 | 2 |  |
 | Coinbase | greenhouse | ok | 221 | 2 |  |
@@ -142,7 +142,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Databricks | greenhouse | ok | 745 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 727 | 0 |  |
+| Anthropic | greenhouse | ok | 726 | 0 |  |
 | OpenAI | ashby | ok | 908 | 0 |  |
 | Perplexity | ashby | ok | 152 | 2 |  |
 | Scale AI | greenhouse | ok | 152 | 1 |  |
@@ -152,7 +152,7 @@ OK means the configured board returned postings; an employer may also post on an
 | xAI | greenhouse | error | 0 | 0 | HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
 | Applied Intuition | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anduril | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Ramp | ashby | ok | 179 | 1 |  |
+| Ramp | ashby | ok | 183 | 1 |  |
 | Brex | greenhouse | ok | 283 | 0 |  |
 | Rippling | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Figma | greenhouse | ok | 152 | 0 |  |
@@ -182,7 +182,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Taktile | ashby | ok | 46 | 0 |  |
 | Omnea | ashby | ok | 68 | 0 |  |
 | Gradient Labs | ashby | ok | 1 | 0 |  |
-| Gusto | greenhouse | ok | 83 | 0 |  |
+| Gusto | greenhouse | ok | 82 | 0 |  |
 | Chime | greenhouse | ok | 76 | 0 |  |
 | N26 | greenhouse | ok | 22 | 0 |  |
 | Revolut | none | unconfigured | 0 | 0 | No approved listing source configured |
