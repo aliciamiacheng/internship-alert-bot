@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-19T21:27:00.821736+00:00
+Checked: 2026-12-20T05:14:36.738109+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -142,7 +142,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Databricks | greenhouse | ok | 745 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 726 | 0 |  |
+| Anthropic | greenhouse | ok | 727 | 0 |  |
 | OpenAI | ashby | ok | 906 | 0 |  |
 | Perplexity | ashby | ok | 152 | 2 |  |
 | Scale AI | greenhouse | ok | 152 | 1 |  |
@@ -156,7 +156,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Brex | greenhouse | ok | 283 | 0 |  |
 | Rippling | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Figma | greenhouse | ok | 152 | 0 |  |
-| Notion | ashby | ok | 173 | 0 |  |
+| Notion | ashby | ok | 172 | 0 |  |
 | Canva | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Plaid | ashby | ok | 129 | 0 |  |
 | Mercury | greenhouse | ok | 60 | 0 |  |
@@ -170,7 +170,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Ashby | ashby | ok | 60 | 0 |  |
 | Webflow | greenhouse | empty | 0 | 0 |  |
 | Airtable | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Miro | ashby | ok | 10 | 0 |  |
+| Miro | ashby | ok | 11 | 0 |  |
 | Amplitude | ashby | ok | 49 | 0 |  |
 | Mixpanel | greenhouse | ok | 37 | 0 |  |
 | Intercom | greenhouse | ok | 160 | 0 |  |
