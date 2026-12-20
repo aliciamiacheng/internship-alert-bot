@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T05:14:36.738109+00:00",
+  "checked_at_utc": "2026-12-20T12:33:01.401904+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -997,7 +997,7 @@
       "company": "Airbnb",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 189,
+      "listings": 190,
       "matches": 0,
       "detail": ""
     },
@@ -1077,7 +1077,7 @@
       "company": "Anthropic",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 727,
+      "listings": 725,
       "matches": 0,
       "detail": ""
     },
@@ -1085,7 +1085,7 @@
       "company": "OpenAI",
       "source": "ashby",
       "status": "ok",
-      "listings": 906,
+      "listings": 904,
       "matches": 0,
       "detail": ""
     },
@@ -1229,7 +1229,7 @@
       "company": "Vercel",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 82,
+      "listings": 81,
       "matches": 0,
       "detail": ""
     },
