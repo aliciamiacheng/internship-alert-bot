@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T12:33:01.401904+00:00",
+  "checked_at_utc": "2026-12-20T21:43:54.755864+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1005,7 +1005,7 @@
       "company": "Stripe",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 741,
+      "listings": 740,
       "matches": 3,
       "detail": ""
     },
@@ -1053,7 +1053,7 @@
       "company": "Databricks",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 745,
+      "listings": 744,
       "matches": 1,
       "detail": ""
     },
@@ -1077,7 +1077,7 @@
       "company": "Anthropic",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 725,
+      "listings": 724,
       "matches": 0,
       "detail": ""
     },
@@ -1165,7 +1165,7 @@
       "company": "Brex",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 283,
+      "listings": 278,
       "matches": 0,
       "detail": ""
     },
