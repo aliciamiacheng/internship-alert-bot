@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-20T21:43:54.755864+00:00
+Checked: 2026-12-21T05:51:11.814625+00:00
 
 empty: 1 | error: 1 | ok: 57 | unconfigured: 129
 
@@ -133,17 +133,17 @@ OK means the configured board returned postings; an employer may also post on an
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 190 | 0 |  |
-| Stripe | greenhouse | ok | 740 | 3 |  |
+| Stripe | greenhouse | ok | 738 | 3 |  |
 | Block | greenhouse | ok | 178 | 0 |  |
-| Robinhood | greenhouse | ok | 215 | 2 |  |
+| Robinhood | greenhouse | ok | 214 | 2 |  |
 | Coinbase | greenhouse | ok | 221 | 2 |  |
 | Datadog | greenhouse | ok | 392 | 0 |  |
-| Snowflake | ashby | ok | 404 | 2 |  |
-| Databricks | greenhouse | ok | 744 | 1 |  |
+| Snowflake | ashby | ok | 405 | 2 |  |
+| Databricks | greenhouse | ok | 745 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anthropic | greenhouse | ok | 724 | 0 |  |
-| OpenAI | ashby | ok | 904 | 0 |  |
+| OpenAI | ashby | ok | 905 | 0 |  |
 | Perplexity | ashby | ok | 152 | 2 |  |
 | Scale AI | greenhouse | ok | 152 | 1 |  |
 | Cohere | ashby | ok | 135 | 0 |  |
@@ -174,7 +174,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Amplitude | ashby | ok | 49 | 0 |  |
 | Mixpanel | greenhouse | ok | 37 | 0 |  |
 | Intercom | greenhouse | ok | 160 | 0 |  |
-| PostHog | ashby | ok | 6 | 0 |  |
+| PostHog | ashby | ok | 5 | 0 |  |
 | Lattice | greenhouse | ok | 9 | 0 |  |
 | Asana | greenhouse | ok | 116 | 0 |  |
 | Monday.com | none | unconfigured | 0 | 0 | No approved listing source configured |
