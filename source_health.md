@@ -1,8 +1,8 @@
 # Internship source verification
 
-Checked: 2026-12-25T06:21:08.568617+00:00
+Checked: 2026-12-25T18:47:46.794501+00:00
 
-empty: 1 | error: 1 | ok: 57 | unconfigured: 129
+empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
 OK means the configured board returned postings; an employer may also post on another portal. Unconfigured and error sources need attention.
 
@@ -170,7 +170,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Ashby | ashby | ok | 57 | 0 |  |
 | Webflow | greenhouse | empty | 0 | 0 |  |
 | Airtable | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Miro | ashby | ok | 11 | 0 |  |
+| Miro | ashby | empty | 0 | 0 |  |
 | Amplitude | ashby | ok | 47 | 0 |  |
 | Mixpanel | greenhouse | ok | 42 | 0 |  |
 | Intercom | greenhouse | ok | 168 | 0 |  |

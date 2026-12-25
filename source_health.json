@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T06:21:08.568617+00:00",
+  "checked_at_utc": "2026-12-25T18:47:46.794501+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1300,8 +1300,8 @@
     {
       "company": "Miro",
       "source": "ashby",
-      "status": "ok",
-      "listings": 11,
+      "status": "empty",
+      "listings": 0,
       "matches": 0,
       "detail": ""
     },
