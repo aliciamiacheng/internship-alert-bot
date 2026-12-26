@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-26T06:08:11.043356+00:00
+Checked: 2026-12-26T13:22:37.993984+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -135,7 +135,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Airbnb | greenhouse | ok | 198 | 0 |  |
 | Stripe | greenhouse | ok | 721 | 3 |  |
 | Block | greenhouse | ok | 174 | 0 |  |
-| Robinhood | greenhouse | ok | 218 | 2 |  |
+| Robinhood | greenhouse | ok | 217 | 2 |  |
 | Coinbase | greenhouse | ok | 214 | 1 |  |
 | Datadog | greenhouse | ok | 375 | 0 |  |
 | Snowflake | ashby | ok | 398 | 2 |  |
