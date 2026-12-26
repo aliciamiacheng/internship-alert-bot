@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T18:47:46.794501+00:00",
+  "checked_at_utc": "2026-12-26T06:08:11.043356+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1045,7 +1045,7 @@
       "company": "Snowflake",
       "source": "ashby",
       "status": "ok",
-      "listings": 399,
+      "listings": 398,
       "matches": 2,
       "detail": ""
     },
