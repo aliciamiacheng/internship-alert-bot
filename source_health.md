@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-26T13:22:37.993984+00:00
+Checked: 2026-12-26T21:59:16.579716+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -142,7 +142,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Databricks | greenhouse | ok | 719 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 736 | 0 |  |
+| Anthropic | greenhouse | ok | 738 | 0 |  |
 | OpenAI | ashby | ok | 878 | 0 |  |
 | Perplexity | ashby | ok | 152 | 2 |  |
 | Scale AI | greenhouse | ok | 145 | 1 |  |
@@ -165,7 +165,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Duolingo | greenhouse | ok | 61 | 0 |  |
 | Atlassian | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Wise | greenhouse | ok | 18 | 0 |  |
-| Monzo | greenhouse | ok | 63 | 0 |  |
+| Monzo | greenhouse | ok | 62 | 0 |  |
 | Linear | ashby | ok | 30 | 0 |  |
 | Ashby | ashby | ok | 57 | 0 |  |
 | Webflow | greenhouse | empty | 0 | 0 |  |
