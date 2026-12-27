@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-26T21:59:16.579716+00:00
+Checked: 2026-12-27T05:56:52.676893+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -139,13 +139,13 @@ OK means the configured board returned postings; an employer may also post on an
 | Coinbase | greenhouse | ok | 214 | 1 |  |
 | Datadog | greenhouse | ok | 375 | 0 |  |
 | Snowflake | ashby | ok | 398 | 2 |  |
-| Databricks | greenhouse | ok | 719 | 1 |  |
+| Databricks | greenhouse | ok | 717 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anthropic | greenhouse | ok | 738 | 0 |  |
 | OpenAI | ashby | ok | 878 | 0 |  |
-| Perplexity | ashby | ok | 152 | 2 |  |
-| Scale AI | greenhouse | ok | 145 | 1 |  |
+| Perplexity | ashby | ok | 153 | 2 |  |
+| Scale AI | greenhouse | ok | 150 | 1 |  |
 | Cohere | ashby | ok | 141 | 0 |  |
 | Mistral AI | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Hugging Face | none | unconfigured | 0 | 0 | No approved listing source configured |

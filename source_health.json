@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T21:59:16.579716+00:00",
+  "checked_at_utc": "2026-12-27T05:56:52.676893+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1053,7 +1053,7 @@
       "company": "Databricks",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 719,
+      "listings": 717,
       "matches": 1,
       "detail": ""
     },
@@ -1093,7 +1093,7 @@
       "company": "Perplexity",
       "source": "ashby",
       "status": "ok",
-      "listings": 152,
+      "listings": 153,
       "matches": 2,
       "detail": ""
     },
@@ -1101,7 +1101,7 @@
       "company": "Scale AI",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 145,
+      "listings": 150,
       "matches": 1,
       "detail": ""
     },
