@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T13:32:57.362670+00:00",
+  "checked_at_utc": "2026-12-27T22:25:12.010071+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1005,7 +1005,7 @@
       "company": "Stripe",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 721,
+      "listings": 722,
       "matches": 3,
       "detail": ""
     },
@@ -1053,7 +1053,7 @@
       "company": "Databricks",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 717,
+      "listings": 716,
       "matches": 1,
       "detail": ""
     },
@@ -1085,7 +1085,7 @@
       "company": "OpenAI",
       "source": "ashby",
       "status": "ok",
-      "listings": 878,
+      "listings": 877,
       "matches": 0,
       "detail": ""
     },
@@ -1325,7 +1325,7 @@
       "company": "Intercom",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 168,
+      "listings": 169,
       "matches": 0,
       "detail": ""
     },
@@ -1381,7 +1381,7 @@
       "company": "Omnea",
       "source": "ashby",
       "status": "ok",
-      "listings": 72,
+      "listings": 75,
       "matches": 0,
       "detail": ""
     },

@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-27T13:32:57.362670+00:00
+Checked: 2026-12-27T22:25:12.010071+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -133,17 +133,17 @@ OK means the configured board returned postings; an employer may also post on an
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 198 | 0 |  |
-| Stripe | greenhouse | ok | 721 | 3 |  |
+| Stripe | greenhouse | ok | 722 | 3 |  |
 | Block | greenhouse | ok | 174 | 0 |  |
 | Robinhood | greenhouse | ok | 218 | 2 |  |
 | Coinbase | greenhouse | ok | 214 | 1 |  |
 | Datadog | greenhouse | ok | 375 | 0 |  |
 | Snowflake | ashby | ok | 398 | 2 |  |
-| Databricks | greenhouse | ok | 717 | 1 |  |
+| Databricks | greenhouse | ok | 716 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anthropic | greenhouse | ok | 738 | 0 |  |
-| OpenAI | ashby | ok | 878 | 0 |  |
+| OpenAI | ashby | ok | 877 | 0 |  |
 | Perplexity | ashby | ok | 153 | 2 |  |
 | Scale AI | greenhouse | ok | 150 | 1 |  |
 | Cohere | ashby | ok | 141 | 0 |  |
@@ -173,14 +173,14 @@ OK means the configured board returned postings; an employer may also post on an
 | Miro | ashby | empty | 0 | 0 |  |
 | Amplitude | ashby | ok | 47 | 0 |  |
 | Mixpanel | greenhouse | ok | 42 | 0 |  |
-| Intercom | greenhouse | ok | 168 | 0 |  |
+| Intercom | greenhouse | ok | 169 | 0 |  |
 | PostHog | ashby | ok | 6 | 0 |  |
 | Lattice | greenhouse | ok | 14 | 0 |  |
 | Asana | greenhouse | ok | 117 | 0 |  |
 | Monday.com | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Check | ashby | ok | 14 | 0 |  |
 | Taktile | ashby | ok | 46 | 0 |  |
-| Omnea | ashby | ok | 72 | 0 |  |
+| Omnea | ashby | ok | 75 | 0 |  |
 | Gradient Labs | ashby | ok | 1 | 0 |  |
 | Gusto | greenhouse | ok | 87 | 0 |  |
 | Chime | greenhouse | ok | 75 | 0 |  |
