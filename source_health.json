@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T05:56:52.676893+00:00",
+  "checked_at_utc": "2026-12-27T13:32:57.362670+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -1021,7 +1021,7 @@
       "company": "Robinhood",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 217,
+      "listings": 218,
       "matches": 2,
       "detail": ""
     },
