@@ -1031,235 +1031,235 @@
   "_sources": {
     "Airbnb": {
       "last_count": 198,
-      "last_success_utc": "2026-12-28T22:38:21.783563+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.223143+00:00"
     },
     "Akuna Capital": {
       "last_count": 32,
-      "last_success_utc": "2026-12-28T22:38:21.545242+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.051556+00:00"
     },
     "Amplitude": {
       "last_count": 49,
-      "last_success_utc": "2026-12-28T22:38:24.107448+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.871987+00:00"
     },
     "Anthropic": {
       "last_count": 738,
-      "last_success_utc": "2026-12-28T22:38:22.604975+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.723680+00:00"
     },
     "Asana": {
       "last_count": 117,
-      "last_success_utc": "2026-12-28T22:38:24.316941+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.039795+00:00"
     },
     "Ashby": {
       "last_count": 58,
-      "last_success_utc": "2026-12-28T22:38:23.892397+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.787442+00:00"
     },
     "Bessemer Venture Partners": {
       "last_count": 1,
-      "last_success_utc": "2026-12-28T22:38:21.732293+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.186435+00:00"
     },
     "Block": {
-      "last_count": 174,
-      "last_success_utc": "2026-12-28T22:38:21.918204+00:00"
+      "last_count": 172,
+      "last_success_utc": "2026-12-28T23:31:02.320557+00:00"
     },
     "Brex": {
       "last_count": 283,
-      "last_success_utc": "2026-12-28T22:38:23.387109+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.346264+00:00"
     },
     "Carta": {
       "last_count": 60,
-      "last_success_utc": "2026-12-28T22:38:24.939448+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.695610+00:00"
     },
     "Charles River Associates": {
       "last_count": 90,
-      "last_success_utc": "2026-12-28T22:38:21.152851+00:00"
+      "last_success_utc": "2026-12-28T23:31:01.784302+00:00"
     },
     "Check": {
       "last_count": 14,
-      "last_success_utc": "2026-12-28T22:38:24.335375+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.061720+00:00"
     },
     "Chime": {
       "last_count": 75,
-      "last_success_utc": "2026-12-28T22:38:24.546415+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.242461+00:00"
     },
     "Cohere": {
       "last_count": 141,
-      "last_success_utc": "2026-12-28T22:38:23.214032+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.190880+00:00"
     },
     "Coinbase": {
       "last_count": 213,
-      "last_success_utc": "2026-12-28T22:38:22.037326+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.403845+00:00"
     },
     "Databricks": {
       "last_count": 701,
-      "last_success_utc": "2026-12-28T22:38:22.537678+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.678386+00:00"
     },
     "Datadog": {
       "last_count": 374,
-      "last_success_utc": "2026-12-28T22:38:22.121733+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.454029+00:00"
     },
     "Duolingo": {
       "last_count": 61,
-      "last_success_utc": "2026-12-28T22:38:23.701190+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.608878+00:00"
     },
     "Figma": {
       "last_count": 152,
-      "last_success_utc": "2026-12-28T22:38:23.431610+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.382730+00:00"
     },
     "Five Rings": {
       "last_count": 22,
-      "last_success_utc": "2026-12-28T22:38:21.594468+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.088520+00:00"
     },
     "Flow Traders": {
       "last_count": 42,
-      "last_success_utc": "2026-12-28T22:38:21.646495+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.119839+00:00"
     },
     "General Atlantic": {
       "last_count": 13,
-      "last_success_utc": "2026-12-28T22:38:21.689405+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.156622+00:00"
     },
     "Gradient Labs": {
       "last_count": 1,
-      "last_success_utc": "2026-12-28T22:38:24.453236+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.159204+00:00"
     },
     "Gusto": {
-      "last_count": 86,
-      "last_success_utc": "2026-12-28T22:38:24.500123+00:00"
+      "last_count": 85,
+      "last_success_utc": "2026-12-28T23:31:04.199901+00:00"
     },
     "IMC": {
-      "last_count": 139,
-      "last_success_utc": "2026-12-28T22:38:21.420313+00:00"
+      "last_count": 140,
+      "last_success_utc": "2026-12-28T23:31:01.982385+00:00"
     },
     "Intercom": {
       "last_count": 171,
-      "last_success_utc": "2026-12-28T22:38:24.203879+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.943060+00:00"
     },
     "Jane Street": {
       "last_count": 212,
-      "last_success_utc": "2026-12-28T22:38:21.206909+00:00"
+      "last_success_utc": "2026-12-28T23:31:01.828160+00:00"
     },
     "Jump Trading": {
       "last_count": 56,
-      "last_success_utc": "2026-12-28T22:38:21.498048+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.020895+00:00"
     },
     "Lattice": {
       "last_count": 14,
-      "last_success_utc": "2026-12-28T22:38:24.268791+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.998493+00:00"
     },
     "Linear": {
       "last_count": 31,
-      "last_success_utc": "2026-12-28T22:38:23.821124+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.712157+00:00"
     },
     "Man Group": {
       "last_count": 55,
-      "last_success_utc": "2026-12-28T22:38:21.312776+00:00"
+      "last_success_utc": "2026-12-28T23:31:01.904636+00:00"
     },
     "Mercury": {
       "last_count": 54,
-      "last_success_utc": "2026-12-28T22:38:23.600851+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.534706+00:00"
     },
     "Miro": {
       "last_count": 0,
-      "last_success_utc": "2026-12-28T22:38:23.951357+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.835457+00:00"
     },
     "Mixpanel": {
       "last_count": 42,
-      "last_success_utc": "2026-12-28T22:38:24.151694+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.904008+00:00"
     },
     "Monzo": {
       "last_count": 62,
-      "last_success_utc": "2026-12-28T22:38:23.795863+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.676438+00:00"
     },
     "N26": {
       "last_count": 16,
-      "last_success_utc": "2026-12-28T22:38:24.596977+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.502690+00:00"
     },
     "NerdWallet": {
       "last_count": 16,
-      "last_success_utc": "2026-12-28T22:38:24.739763+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.598292+00:00"
     },
     "Notion": {
       "last_count": 174,
-      "last_success_utc": "2026-12-28T22:38:23.500240+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.454684+00:00"
     },
     "Omnea": {
       "last_count": 75,
-      "last_success_utc": "2026-12-28T22:38:24.411573+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.139629+00:00"
     },
     "OpenAI": {
       "last_count": 874,
-      "last_success_utc": "2026-12-28T22:38:22.886268+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.022311+00:00"
     },
     "Perplexity": {
       "last_count": 153,
-      "last_success_utc": "2026-12-28T22:38:23.061753+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.089284+00:00"
     },
     "Plaid": {
       "last_count": 126,
-      "last_success_utc": "2026-12-28T22:38:23.555923+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.503725+00:00"
     },
     "Pleo": {
       "last_count": 19,
-      "last_success_utc": "2026-12-28T22:38:24.675018+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.535387+00:00"
     },
     "Point72": {
       "last_count": 202,
-      "last_success_utc": "2026-12-28T22:38:21.263009+00:00"
+      "last_success_utc": "2026-12-28T23:31:01.872372+00:00"
     },
     "PostHog": {
       "last_count": 6,
-      "last_success_utc": "2026-12-28T22:38:24.224930+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.965962+00:00"
     },
     "Ramp": {
       "last_count": 178,
-      "last_success_utc": "2026-12-28T22:38:23.339457+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.306539+00:00"
     },
     "Robinhood": {
       "last_count": 214,
-      "last_success_utc": "2026-12-28T22:38:21.976807+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.361081+00:00"
     },
     "Scale AI": {
       "last_count": 151,
-      "last_success_utc": "2026-12-28T22:38:23.161178+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.126254+00:00"
     },
     "Schonfeld": {
       "last_count": 60,
-      "last_success_utc": "2026-12-28T22:38:21.361151+00:00"
+      "last_success_utc": "2026-12-28T23:31:01.940025+00:00"
     },
     "Snowflake": {
       "last_count": 391,
-      "last_success_utc": "2026-12-28T22:38:22.462805+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.624987+00:00"
     },
     "Stripe": {
       "last_count": 721,
-      "last_success_utc": "2026-12-28T22:38:21.852196+00:00"
+      "last_success_utc": "2026-12-28T23:31:02.274461+00:00"
     },
     "Taktile": {
       "last_count": 46,
-      "last_success_utc": "2026-12-28T22:38:24.371824+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.094381+00:00"
     },
     "Tripadvisor": {
       "last_count": 25,
-      "last_success_utc": "2026-12-28T22:38:24.719595+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.575887+00:00"
     },
     "Vanta": {
       "last_count": 37,
-      "last_success_utc": "2026-12-28T22:38:24.854211+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.660110+00:00"
     },
     "Vercel": {
       "last_count": 81,
-      "last_success_utc": "2026-12-28T22:38:23.651657+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.573575+00:00"
     },
     "Webflow": {
       "last_count": 0,
-      "last_success_utc": "2026-12-28T22:38:23.938663+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.818686+00:00"
     },
     "Wise": {
       "last_count": 18,
-      "last_success_utc": "2026-12-28T22:38:23.746229+00:00"
+      "last_success_utc": "2026-12-28T23:31:03.640559+00:00"
     },
     "Zocdoc": {
       "last_count": 64,
-      "last_success_utc": "2026-12-28T22:38:24.825601+00:00"
+      "last_success_utc": "2026-12-28T23:31:04.631480+00:00"
     },
     "xAI": {
       "last_count": 300,

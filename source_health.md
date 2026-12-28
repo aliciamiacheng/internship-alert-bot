@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-28T22:38:24.941169+00:00
+Checked: 2026-12-28T23:31:04.696991+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -89,7 +89,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Squarepoint | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Qube Research & Technologies | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Optiver | none | unconfigured | 0 | 0 | No approved listing source configured |
-| IMC | greenhouse | ok | 139 | 2 |  |
+| IMC | greenhouse | ok | 140 | 2 |  |
 | Hudson River Trading | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Jump Trading | greenhouse | ok | 56 | 2 |  |
 | DRW | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -134,7 +134,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 198 | 0 |  |
 | Stripe | greenhouse | ok | 721 | 3 |  |
-| Block | greenhouse | ok | 174 | 0 |  |
+| Block | greenhouse | ok | 172 | 0 |  |
 | Robinhood | greenhouse | ok | 214 | 2 |  |
 | Coinbase | greenhouse | ok | 213 | 1 |  |
 | Datadog | greenhouse | ok | 374 | 0 |  |
@@ -182,7 +182,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Taktile | ashby | ok | 46 | 0 |  |
 | Omnea | ashby | ok | 75 | 0 |  |
 | Gradient Labs | ashby | ok | 1 | 0 |  |
-| Gusto | greenhouse | ok | 86 | 0 |  |
+| Gusto | greenhouse | ok | 85 | 0 |  |
 | Chime | greenhouse | ok | 75 | 0 |  |
 | N26 | greenhouse | ok | 16 | 0 |  |
 | Revolut | none | unconfigured | 0 | 0 | No approved listing source configured |
