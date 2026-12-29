@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-28T23:31:04.696991+00:00
+Checked: 2026-12-29T07:19:45.734186+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -89,7 +89,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Squarepoint | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Qube Research & Technologies | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Optiver | none | unconfigured | 0 | 0 | No approved listing source configured |
-| IMC | greenhouse | ok | 140 | 2 |  |
+| IMC | greenhouse | ok | 141 | 2 |  |
 | Hudson River Trading | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Jump Trading | greenhouse | ok | 56 | 2 |  |
 | DRW | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -133,16 +133,16 @@ OK means the configured board returned postings; an employer may also post on an
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 198 | 0 |  |
-| Stripe | greenhouse | ok | 721 | 3 |  |
+| Stripe | greenhouse | ok | 720 | 3 |  |
 | Block | greenhouse | ok | 172 | 0 |  |
 | Robinhood | greenhouse | ok | 214 | 2 |  |
-| Coinbase | greenhouse | ok | 213 | 1 |  |
-| Datadog | greenhouse | ok | 374 | 0 |  |
-| Snowflake | ashby | ok | 391 | 2 |  |
-| Databricks | greenhouse | ok | 701 | 1 |  |
+| Coinbase | greenhouse | ok | 211 | 1 |  |
+| Datadog | greenhouse | ok | 375 | 0 |  |
+| Snowflake | ashby | ok | 392 | 2 |  |
+| Databricks | greenhouse | ok | 699 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 738 | 0 |  |
+| Anthropic | greenhouse | ok | 737 | 0 |  |
 | OpenAI | ashby | ok | 874 | 0 |  |
 | Perplexity | ashby | ok | 153 | 2 |  |
 | Scale AI | greenhouse | ok | 151 | 1 |  |
