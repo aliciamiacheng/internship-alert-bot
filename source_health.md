@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-30T06:44:50.659785+00:00
+Checked: 2026-12-30T19:40:51.380849+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -27,7 +27,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Altman Solon | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Analysis Group | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Cornerstone Research | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Charles River Associates | greenhouse | ok | 90 | 3 |  |
+| Charles River Associates | greenhouse | ok | 91 | 3 |  |
 | NERA Economic Consulting | none | unconfigured | 0 | 0 | No approved listing source configured |
 | ZS Associates | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Simon-Kucher | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -74,7 +74,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Citadel | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Citadel Securities | none | unconfigured | 0 | 0 | No approved listing source configured |
 | D. E. Shaw | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Point72 | greenhouse | ok | 201 | 6 |  |
+| Point72 | greenhouse | ok | 200 | 5 |  |
 | Two Sigma | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Bridgewater | none | unconfigured | 0 | 0 | No approved listing source configured |
 | AQR Capital Management | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -85,7 +85,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Brevan Howard | none | unconfigured | 0 | 0 | No approved listing source configured |
 | ExodusPoint | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Soros Fund Management | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Schonfeld | greenhouse | ok | 60 | 1 |  |
+| Schonfeld | greenhouse | ok | 61 | 1 |  |
 | Squarepoint | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Qube Research & Technologies | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Optiver | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -95,7 +95,7 @@ OK means the configured board returned postings; an employer may also post on an
 | DRW | none | unconfigured | 0 | 0 | No approved listing source configured |
 | SIG | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Virtu Financial | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Akuna Capital | greenhouse | ok | 32 | 1 |  |
+| Akuna Capital | greenhouse | ok | 31 | 1 |  |
 | Five Rings | greenhouse | ok | 22 | 1 |  |
 | Belvedere Trading | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Flow Traders | greenhouse | ok | 42 | 1 |  |
@@ -134,19 +134,19 @@ OK means the configured board returned postings; an employer may also post on an
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 197 | 0 |  |
 | Stripe | greenhouse | ok | 720 | 3 |  |
-| Block | greenhouse | ok | 170 | 0 |  |
-| Robinhood | greenhouse | ok | 219 | 2 |  |
+| Block | greenhouse | ok | 172 | 0 |  |
+| Robinhood | greenhouse | ok | 216 | 1 |  |
 | Coinbase | greenhouse | ok | 211 | 1 |  |
-| Datadog | greenhouse | ok | 374 | 0 |  |
-| Snowflake | ashby | ok | 392 | 2 |  |
-| Databricks | greenhouse | ok | 686 | 1 |  |
+| Datadog | greenhouse | ok | 372 | 0 |  |
+| Snowflake | ashby | ok | 391 | 2 |  |
+| Databricks | greenhouse | ok | 683 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Anthropic | greenhouse | ok | 735 | 0 |  |
 | OpenAI | ashby | ok | 875 | 0 |  |
 | Perplexity | ashby | ok | 153 | 2 |  |
 | Scale AI | greenhouse | ok | 151 | 1 |  |
-| Cohere | ashby | ok | 140 | 0 |  |
+| Cohere | ashby | ok | 139 | 0 |  |
 | Mistral AI | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Hugging Face | none | unconfigured | 0 | 0 | No approved listing source configured |
 | xAI | greenhouse | error | 0 | 0 | HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
@@ -161,13 +161,13 @@ OK means the configured board returned postings; an employer may also post on an
 | Plaid | ashby | ok | 123 | 0 |  |
 | Mercury | greenhouse | ok | 54 | 0 |  |
 | Deel | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Vercel | greenhouse | ok | 82 | 0 |  |
+| Vercel | greenhouse | ok | 81 | 0 |  |
 | Duolingo | greenhouse | ok | 61 | 0 |  |
 | Atlassian | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Wise | greenhouse | ok | 18 | 0 |  |
 | Monzo | greenhouse | ok | 60 | 0 |  |
 | Linear | ashby | ok | 31 | 0 |  |
-| Ashby | ashby | ok | 58 | 0 |  |
+| Ashby | ashby | ok | 59 | 0 |  |
 | Webflow | greenhouse | empty | 0 | 0 |  |
 | Airtable | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Miro | ashby | empty | 0 | 0 |  |
@@ -182,11 +182,11 @@ OK means the configured board returned postings; an employer may also post on an
 | Taktile | ashby | ok | 46 | 0 |  |
 | Omnea | ashby | ok | 76 | 0 |  |
 | Gradient Labs | ashby | ok | 1 | 0 |  |
-| Gusto | greenhouse | ok | 86 | 0 |  |
+| Gusto | greenhouse | ok | 85 | 0 |  |
 | Chime | greenhouse | ok | 75 | 0 |  |
 | N26 | greenhouse | ok | 16 | 0 |  |
 | Revolut | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Pleo | ashby | ok | 18 | 0 |  |
+| Pleo | ashby | ok | 20 | 0 |  |
 | Turo | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Klook | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Tripadvisor | greenhouse | ok | 25 | 0 |  |

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T06:44:50.659785+00:00",
+  "checked_at_utc": "2026-12-30T19:40:51.380849+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -157,7 +157,7 @@
       "company": "Charles River Associates",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 90,
+      "listings": 91,
       "matches": 3,
       "detail": ""
     },
@@ -533,8 +533,8 @@
       "company": "Point72",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 201,
-      "matches": 6,
+      "listings": 200,
+      "matches": 5,
       "detail": ""
     },
     {
@@ -621,7 +621,7 @@
       "company": "Schonfeld",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 60,
+      "listings": 61,
       "matches": 1,
       "detail": ""
     },
@@ -701,7 +701,7 @@
       "company": "Akuna Capital",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 32,
+      "listings": 31,
       "matches": 1,
       "detail": ""
     },
@@ -1013,7 +1013,7 @@
       "company": "Block",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 170,
+      "listings": 172,
       "matches": 0,
       "detail": ""
     },
@@ -1021,8 +1021,8 @@
       "company": "Robinhood",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 219,
-      "matches": 2,
+      "listings": 216,
+      "matches": 1,
       "detail": ""
     },
     {
@@ -1037,7 +1037,7 @@
       "company": "Datadog",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 374,
+      "listings": 372,
       "matches": 0,
       "detail": ""
     },
@@ -1045,7 +1045,7 @@
       "company": "Snowflake",
       "source": "ashby",
       "status": "ok",
-      "listings": 392,
+      "listings": 391,
       "matches": 2,
       "detail": ""
     },
@@ -1053,7 +1053,7 @@
       "company": "Databricks",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 686,
+      "listings": 683,
       "matches": 1,
       "detail": ""
     },
@@ -1109,7 +1109,7 @@
       "company": "Cohere",
       "source": "ashby",
       "status": "ok",
-      "listings": 140,
+      "listings": 139,
       "matches": 0,
       "detail": ""
     },
@@ -1229,7 +1229,7 @@
       "company": "Vercel",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 82,
+      "listings": 81,
       "matches": 0,
       "detail": ""
     },
@@ -1277,7 +1277,7 @@
       "company": "Ashby",
       "source": "ashby",
       "status": "ok",
-      "listings": 58,
+      "listings": 59,
       "matches": 0,
       "detail": ""
     },
@@ -1397,7 +1397,7 @@
       "company": "Gusto",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 86,
+      "listings": 85,
       "matches": 0,
       "detail": ""
     },
@@ -1429,7 +1429,7 @@
       "company": "Pleo",
       "source": "ashby",
       "status": "ok",
-      "listings": 18,
+      "listings": 20,
       "matches": 0,
       "detail": ""
     },
