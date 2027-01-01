@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2027-01-01T07:09:15.958132+00:00
+Checked: 2027-01-01T19:58:29.897941+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -80,7 +80,7 @@ OK means the configured board returned postings; an employer may also post on an
 | AQR Capital Management | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Balyasny Asset Management | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Millennium | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Man Group | greenhouse | ok | 55 | 1 |  |
+| Man Group | greenhouse | ok | 54 | 1 |  |
 | Marshall Wace | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Brevan Howard | none | unconfigured | 0 | 0 | No approved listing source configured |
 | ExodusPoint | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -98,7 +98,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Akuna Capital | greenhouse | ok | 31 | 1 |  |
 | Five Rings | greenhouse | ok | 22 | 1 |  |
 | Belvedere Trading | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Flow Traders | greenhouse | ok | 42 | 1 |  |
+| Flow Traders | greenhouse | ok | 41 | 1 |  |
 | BP Trading & Shipping | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Blackstone | none | unconfigured | 0 | 0 | No approved listing source configured |
 | KKR | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -134,8 +134,8 @@ OK means the configured board returned postings; an employer may also post on an
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 197 | 0 |  |
 | Stripe | greenhouse | ok | 717 | 3 |  |
-| Block | greenhouse | ok | 173 | 0 |  |
-| Robinhood | greenhouse | ok | 214 | 1 |  |
+| Block | greenhouse | ok | 172 | 0 |  |
+| Robinhood | greenhouse | ok | 201 | 0 |  |
 | Coinbase | greenhouse | ok | 211 | 1 |  |
 | Datadog | greenhouse | ok | 373 | 0 |  |
 | Snowflake | ashby | ok | 390 | 2 |  |
