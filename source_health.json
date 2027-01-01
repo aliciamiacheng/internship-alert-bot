@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T19:57:39.691907+00:00",
+  "checked_at_utc": "2027-01-01T07:09:15.958132+00:00",
   "companies": [
     {
       "company": "McKinsey",
@@ -157,7 +157,7 @@
       "company": "Charles River Associates",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 91,
+      "listings": 90,
       "matches": 3,
       "detail": ""
     },
@@ -1021,7 +1021,7 @@
       "company": "Robinhood",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 215,
+      "listings": 214,
       "matches": 1,
       "detail": ""
     },
@@ -1077,7 +1077,7 @@
       "company": "Anthropic",
       "source": "greenhouse",
       "status": "ok",
-      "listings": 735,
+      "listings": 736,
       "matches": 0,
       "detail": ""
     },

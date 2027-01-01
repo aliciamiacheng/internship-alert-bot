@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2026-12-31T19:57:39.691907+00:00
+Checked: 2027-01-01T07:09:15.958132+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -27,7 +27,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Altman Solon | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Analysis Group | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Cornerstone Research | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Charles River Associates | greenhouse | ok | 91 | 3 |  |
+| Charles River Associates | greenhouse | ok | 90 | 3 |  |
 | NERA Economic Consulting | none | unconfigured | 0 | 0 | No approved listing source configured |
 | ZS Associates | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Simon-Kucher | none | unconfigured | 0 | 0 | No approved listing source configured |
@@ -135,14 +135,14 @@ OK means the configured board returned postings; an employer may also post on an
 | Airbnb | greenhouse | ok | 197 | 0 |  |
 | Stripe | greenhouse | ok | 717 | 3 |  |
 | Block | greenhouse | ok | 173 | 0 |  |
-| Robinhood | greenhouse | ok | 215 | 1 |  |
+| Robinhood | greenhouse | ok | 214 | 1 |  |
 | Coinbase | greenhouse | ok | 211 | 1 |  |
 | Datadog | greenhouse | ok | 373 | 0 |  |
 | Snowflake | ashby | ok | 390 | 2 |  |
 | Databricks | greenhouse | ok | 683 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 735 | 0 |  |
+| Anthropic | greenhouse | ok | 736 | 0 |  |
 | OpenAI | ashby | ok | 875 | 0 |  |
 | Perplexity | ashby | ok | 155 | 2 |  |
 | Scale AI | greenhouse | ok | 152 | 1 |  |
