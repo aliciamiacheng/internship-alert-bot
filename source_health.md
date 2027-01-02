@@ -1,6 +1,6 @@
 # Internship source verification
 
-Checked: 2027-01-01T19:58:29.897941+00:00
+Checked: 2027-01-02T06:40:32.878050+00:00
 
 empty: 2 | error: 1 | ok: 56 | unconfigured: 129
 
@@ -133,16 +133,16 @@ OK means the configured board returned postings; an employer may also post on an
 | Apple | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Uber | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Airbnb | greenhouse | ok | 197 | 0 |  |
-| Stripe | greenhouse | ok | 717 | 3 |  |
-| Block | greenhouse | ok | 172 | 0 |  |
+| Stripe | greenhouse | ok | 716 | 3 |  |
+| Block | greenhouse | ok | 173 | 0 |  |
 | Robinhood | greenhouse | ok | 201 | 0 |  |
-| Coinbase | greenhouse | ok | 211 | 1 |  |
+| Coinbase | greenhouse | ok | 210 | 1 |  |
 | Datadog | greenhouse | ok | 373 | 0 |  |
 | Snowflake | ashby | ok | 390 | 2 |  |
 | Databricks | greenhouse | ok | 683 | 1 |  |
 | Palantir | none | unconfigured | 0 | 0 | No approved listing source configured |
 | NVIDIA | none | unconfigured | 0 | 0 | No approved listing source configured |
-| Anthropic | greenhouse | ok | 736 | 0 |  |
+| Anthropic | greenhouse | ok | 737 | 0 |  |
 | OpenAI | ashby | ok | 875 | 0 |  |
 | Perplexity | ashby | ok | 155 | 2 |  |
 | Scale AI | greenhouse | ok | 152 | 1 |  |
@@ -184,7 +184,7 @@ OK means the configured board returned postings; an employer may also post on an
 | Gradient Labs | ashby | ok | 1 | 0 |  |
 | Gusto | greenhouse | ok | 85 | 0 |  |
 | Chime | greenhouse | ok | 75 | 0 |  |
-| N26 | greenhouse | ok | 17 | 0 |  |
+| N26 | greenhouse | ok | 19 | 0 |  |
 | Revolut | none | unconfigured | 0 | 0 | No approved listing source configured |
 | Pleo | ashby | ok | 20 | 0 |  |
 | Turo | none | unconfigured | 0 | 0 | No approved listing source configured |
